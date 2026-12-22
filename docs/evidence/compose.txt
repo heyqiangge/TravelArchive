@@ -1,0 +1,3 @@
+已生成 .env，请妥善备份。继续前运行 docker compose config --quiet。
+PASS Compose 配置解析、私有配置文件权限与重复执行保护
+PASS 预编译部署 Compose 合并配置检查

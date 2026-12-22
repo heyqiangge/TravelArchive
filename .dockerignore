@@ -1,0 +1,22 @@
+# Send only source inputs to the Docker builder.
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!index.html
+!tsconfig.json
+!vite.config.ts
+!src/
+!src/**
+!public/
+!public/**
+!backend/
+!backend/pom.xml
+!backend/src/
+!backend/src/main/
+!backend/src/main/**
+**/.DS_Store
+**/.env*
+**/*.log
+**/target/
+**/node_modules/

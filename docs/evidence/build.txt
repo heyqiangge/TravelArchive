@@ -1,0 +1,20 @@
+前端最终构建与类型检查
+> tsc --noEmit
+vite v7.3.8 building client environment for production...
+✓ 1725 modules transformed.
+assets/index-CnCoeCjF.css                                  152.53 kB │ gzip:  60.96 kB
+assets/index-De9jpH31.js                                   423.59 kB │ gzip: 144.12 kB
+✓ built in 4m 13s
+
+后端测试与首次打包
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 969.9 s -- in cn.travelarchive.trip.TravelApiTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.978 s -- in cn.travelarchive.trip.RulesTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 24.04 s -- in cn.travelarchive.photo.UploadQuotaTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 337.6 s -- in cn.travelarchive.photo.AuthPhotoApiTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-20T22:55:13+08:00
+
+同步前端修复后执行 Maven 离线打包，后端代码未改，复用上轮测试结果
+[INFO] BUILD SUCCESS
+[INFO] Finished at: 2026-12-20T23:19:42+08:00
